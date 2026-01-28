@@ -1,0 +1,12 @@
+[project]
+name = "poc-audit-engine"
+version = "0.1.0"
+description = "Proof of Contribution audit engine prototype"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.7.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

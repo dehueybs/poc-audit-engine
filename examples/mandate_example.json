@@ -1,0 +1,50 @@
+{
+  "submission_id": "s1",
+  "claimant": "@example_contributor",
+  "mandate": {
+    "mandate_id": "m1",
+    "workstream_type": "docs_research_governance",
+    "title": "Draft governance proposal + decision memo",
+    "objectives": [
+      "Produce a governance proposal describing scope, rationale, and expected impact",
+      "Include a decision memo with options considered and recommendation",
+      "Provide a short risk/mitigation section and review checklist"
+    ],
+    "scope_in": [
+      "Token-holder voting flow",
+      "Roles and responsibilities",
+      "Implementation steps and timeline"
+    ],
+    "scope_out": [
+      "Smart contract implementation",
+      "UI build"
+    ],
+    "acceptance_criteria": [
+      "Proposal includes at least 3 options and trade-offs",
+      "Recommendation is explicit and justified",
+      "Risks include at least 5 concrete items with mitigations",
+      "Document is structured with headings and is reproducible (version/date noted)"
+    ],
+    "estimated_effort_hours": 10,
+    "requested_payout_usd": 800
+  },
+  "artefacts": [
+    {
+      "artefact_id": "a1",
+      "kind": "text",
+      "title": "Governance proposal draft (excerpt)",
+      "content": "Title: Governance Proposal v0.1 (2026-01-28)\n\nSummary:\nThis proposal updates the token-holder voting flow...\n\nOptions:\n1) Keep current flow...\n2) Add quorum threshold...\n3) Delegate-weighted voting...\n\nRisks:\n- Voter apathy...\n- Centralisation risk...\n\nChecklist:\n- Links verified\n- Numbers consistent\n"
+    },
+    {
+      "artefact_id": "a2",
+      "kind": "link",
+      "title": "Forum discussion thread (placeholder)",
+      "uri": "https://example.com/thread/123"
+    }
+  ],
+  "self_reported": {
+    "hours_spent": 12,
+    "tools_used": ["docs", "forum"],
+    "summary": "Drafted proposal, compared options, wrote risks, posted to forum."
+  }
+}
